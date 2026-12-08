@@ -12,8 +12,3 @@ I'm mostly drawing boxes and stuff.
 ### Experimenting with
 
 [![](https://skillicons.dev/icons?i=bsd,c,rust)](https://skillicons.dev)
-
----    
-
-### The truth
-![image](https://i.imgflip.com/7evdaa.jpg)
