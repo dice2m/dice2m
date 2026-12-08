@@ -3,7 +3,7 @@ I'm mostly drawing boxes and stuff.
 
 ### What I love to use
 
-[![](https://skillicons.dev/icons?i=kubernetes,linux,docker,aws,azure,gcp,terraform,gitlab)](https://skillicons.dev)
+[![](https://skillicons.dev/icons?i=linux,docker,kubernetes,aws,azure,gcp,terraform,argocd,ansible,gitlab)](https://skillicons.dev)
 
 ### Currently learning
 
