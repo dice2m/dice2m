@@ -6,7 +6,7 @@ I'm mostly drawing boxes and stuff.
 
 ### What I love to use
 
-[![](https://skillicons.dev/icons?i=kubernetes,docker,aws,azure,gcp,terraform,redhat,linux,gitlab,latex)](https://skillicons.dev)
+[![](https://skillicons.dev/icons?i=kubernetes,linux,docker,aws,azure,gcp,terraform,gitlab)](https://skillicons.dev)
 
 ### Currently learning
 
@@ -14,7 +14,7 @@ I'm mostly drawing boxes and stuff.
 
 ### Experimenting with
 
-[![](https://skillicons.dev/icons?i=ai,python,redis)](https://skillicons.dev)
+[![](https://skillicons.dev/icons?i=bsd,c,rust)](https://skillicons.dev)
 
 ---    
 
